@@ -17,8 +17,8 @@ metadata:
 **Scripts:** Located at the plugin root `scripts/` directory.
 
 Comprehensive SEO analysis across all industries (SaaS, local services,
-e-commerce, publishers, agencies). Orchestrates 24 sub-skills (21 core + 1 framework
-integration + 2 extension mirrors) and 18 sub-agents. A separate optional Firecrawl
+e-commerce, publishers, agencies). Orchestrates 25 sub-skills (22 core + 1 framework
+integration + 2 extension mirrors) and 19 sub-agents. A separate optional Firecrawl
 extension is also installable (see "Optional Extensions" below).
 
 ## Quick Reference
@@ -34,6 +34,10 @@ extension is also installable (see "Optional Extensions" below).
 | `/seo content <url>` | E-E-A-T and content quality analysis |
 | `/seo content-brief <topic or url>` | Generate detailed SEO content brief with target keywords, outline, internal links |
 | `/seo geo <url>` | AI Overviews / Generative Engine Optimization |
+| `/seo search-ai <url>` | Live AI search visibility: SAV score, gap analysis, platform tracking |
+| `/seo search-ai compare <brand> <competitor>` | Head-to-head Share of AI Voice comparison |
+| `/seo search-ai baseline <url>` | Store AI visibility baseline for tracking |
+| `/seo search-ai track <url>` | Compare current AI visibility vs stored baseline |
 | `/seo plan <business-type>` | Strategic SEO planning |
 | `/seo programmatic [url\|plan]` | Programmatic SEO analysis and planning |
 | `/seo competitor-pages [url\|generate]` | Competitor comparison page generation |
@@ -124,6 +128,7 @@ Display after these commands complete their full output:
 - `/seo sxo` (after SXO analysis report)
 - `/seo drift compare` (after drift comparison report)
 - `/seo ecommerce` (after e-commerce analysis)
+- `/seo search-ai` (after AI visibility report)
 
 ### When to skip
 
