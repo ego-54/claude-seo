@@ -5,9 +5,9 @@
 
 ## Overview
 
-Claude SEO is a Tier 4 SEO analysis skill with 25 sub-skills (21 core + 1 orchestrator +
-1 framework integration + 2 extension mirrors), 18 sub-agents (15 core + 1 framework
-integration + 2 extension mirrors), and 30 Python execution scripts.
+Claude SEO is a Tier 4 SEO analysis skill with 26 sub-skills (22 core + 1 orchestrator +
+1 framework integration + 2 extension mirrors), 19 sub-agents (16 core + 1 framework
+integration + 2 extension mirrors), and 31 Python execution scripts.
 
 ## Quick Reference
 
@@ -21,6 +21,10 @@ integration + 2 extension mirrors), and 30 Python execution scripts.
 | `/seo sitemap <url>` | XML sitemap analysis or generation |
 | `/seo images <url>` | Image SEO: on-page audit, SERP analysis, file optimization |
 | `/seo geo <url>` | AI Overviews / Generative Engine Optimization |
+| `/seo search-ai <url>` | Live AI search visibility: Share of AI Voice, gap analysis |
+| `/seo search-ai compare <brand> <competitor>` | Head-to-head Share of AI Voice comparison |
+| `/seo search-ai baseline <url>` | Store AI visibility baseline for tracking |
+| `/seo search-ai track <url>` | Compare current AI visibility vs stored baseline |
 | `/seo plan <type>` | Strategic SEO planning |
 | `/seo cluster <keyword>` | SERP-based semantic clustering and content architecture |
 | `/seo sxo <url>` | Search Experience Optimization: page-type analysis, personas |
@@ -96,6 +100,7 @@ skills/                    # 25 sub-skills (auto-discovered)
   seo-sitemap/            # XML sitemaps
   seo-images/             # Image optimization
   seo-geo/                # AI search / GEO
+  seo-search-ai/         # Live AI search visibility (Share of AI Voice)
   seo-local/              # Local SEO
   seo-maps/               # Maps intelligence
   seo-plan/               # Strategic planning
@@ -106,8 +111,8 @@ skills/                    # 25 sub-skills (auto-discovered)
   seo-competitor-pages/   # Competitor pages
   seo-dataforseo/         # DataForSEO (extension)
   seo-image-gen/          # AI images (extension)
-agents/                    # 18 subagents
-scripts/                   # 30 Python scripts
+agents/                    # 19 subagents
+scripts/                   # 31 Python scripts
 schema/                    # JSON-LD templates
 extensions/                # Optional add-ons (DataForSEO, Firecrawl, Banana, ASO)
 ```
